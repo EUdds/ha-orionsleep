@@ -1,0 +1,15 @@
+{
+  "domain": "orionsleep",
+  "name": "Orion Sleep",
+  "categories": ["climate"],
+  "codeowners": ["@EUdds"],
+  "config_flow": true,
+  "connectivity": ["cloud"],
+  "documentation": "https://github.com/EUdds/ha-orionsleep",
+  "integration_type": "hub",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/EUdds/ha-orionsleep/issues",
+  "loggers": ["orionsleep"],
+  "requirements": ["orionsleep==0.1.0"],
+  "version": "0.1.0"
+}

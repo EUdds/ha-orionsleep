@@ -1,0 +1,88 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Account is already configured",
+      "reauth_successful": "Re-authentication was successful",
+      "unique_id_mismatch": "The API key belongs to a different Orion Sleep account"
+    },
+    "error": {
+      "cannot_connect": "Failed to connect",
+      "invalid_auth": "Invalid authentication",
+      "unknown": "Unexpected error"
+    },
+    "step": {
+      "reauth_confirm": {
+        "data": {
+          "api_key": "API key"
+        },
+        "data_description": {
+          "api_key": "API key from {api_keys_url}"
+        },
+        "description": "Your Orion Sleep API key is no longer valid. Enter a new API key to continue.",
+        "title": "Reauthenticate Orion Sleep"
+      },
+      "user": {
+        "data": {
+          "api_key": "API key"
+        },
+        "data_description": {
+          "api_key": "API key from {api_keys_url}"
+        }
+      }
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "sleep_in_progress": {
+        "name": "Sleep session"
+      },
+      "thermal_relief": {
+        "name": "Thermal relief"
+      },
+      "water_problem": {
+        "name": "Water level"
+      }
+    },
+    "climate": {
+      "zone": {
+        "state_attributes": {
+          "preset_mode": {
+            "state": {
+              "thermal_relief": "Thermal relief"
+            }
+          }
+        }
+      }
+    },
+    "number": {
+      "led_brightness": {
+        "name": "LED brightness"
+      }
+    },
+    "sensor": {
+      "away_return_date": {
+        "name": "Away return date"
+      },
+      "sleep_rating": {
+        "name": "Sleep rating"
+      },
+      "sleep_score": {
+        "name": "Sleep score"
+      },
+      "thermal_relief_end_time": {
+        "name": "Thermal relief ends"
+      },
+      "water_fill": {
+        "name": "Water status"
+      }
+    },
+    "switch": {
+      "away_mode": {
+        "name": "Away mode"
+      },
+      "quiet_mode": {
+        "name": "Quiet mode"
+      }
+    }
+  }
+}
