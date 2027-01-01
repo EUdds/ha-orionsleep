@@ -11,5 +11,5 @@
   "issue_tracker": "https://github.com/EUdds/ha-orionsleep/issues",
   "loggers": ["orionsleep"],
   "requirements": ["orionsleep==0.1.0"],
-  "version": "0.1.0"
+  "version": "0.1.1"
 }
