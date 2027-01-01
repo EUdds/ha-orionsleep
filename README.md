@@ -4,8 +4,8 @@ Home Assistant custom integration for [Orion Sleep](https://orionsleep.com/) sma
 
 ## Features
 
-- **Zone climate control:** Power, target temperature, measured temperature, and cooling thermal relief preset.
-- **Bed controls:** Quiet mode switch and LED brightness slider (`0–100%`).
+- **Sleep Zone climate control:** Power, target temperature, measured temperature, and cooling thermal relief preset.
+- **Tower controls:** Quiet mode switch and LED brightness.
 - **Account & sleep data:** Away mode switch, away return date, daily sleep score/rating, and active sleep session status.
 - **Diagnostics:** Connectivity, water level alert, water status, and thermal relief end time.
 
